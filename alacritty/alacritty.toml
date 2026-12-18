@@ -1,0 +1,45 @@
+# Alacritty configuration — JetBrains Mono (Bold)
+# Docs: man 5 alacritty
+#
+# Theme: pick ONE import below.
+#   themes/light.toml             = One Light (white mode)
+#   themes/dark.toml              = Alacritty default dark
+#   themes/dracula-dark.toml      = Dracula dark (official)
+#   themes/dracula-light.toml     = Dracula light (Alucard)
+#   themes/catppuccin-mocha.toml  = Catppuccin Mocha (dark)  (active, default)
+#   themes/catppuccin-latte.toml  = Catppuccin Latte (light)
+
+[general]
+import = ["themes/catppuccin-mocha.toml"]
+# Light mode: swap the line above for:
+# import = ["themes/catppuccin-latte.toml"]
+live_config_reload = true
+
+[font]
+size = 10.0
+
+[font.normal]
+family = "JetBrains Mono"
+style = "Bold"
+
+[font.bold]
+family = "JetBrains Mono"
+style = "Bold"
+
+[font.italic]
+family = "JetBrains Mono"
+style = "Italic"
+
+[font.bold_italic]
+family = "JetBrains Mono"
+style = "Bold Italic"
+
+[window]
+padding = { x = 8, y = 8 }
+dynamic_padding = true
+
+[scrolling]
+history = 10000
+
+[cursor]
+style = { shape = "Block", blinking = "Off" }
