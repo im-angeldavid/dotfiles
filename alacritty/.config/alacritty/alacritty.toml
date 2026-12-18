@@ -38,6 +38,10 @@ style = "Bold Italic"
 padding = { x = 8, y = 8 }
 dynamic_padding = true
 
+[window.dimensions]
+columns = 100
+lines = 32
+
 [scrolling]
 history = 10000
 
