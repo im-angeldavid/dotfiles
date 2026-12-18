@@ -1,0 +1,64 @@
+# Dracula Light (Alucard) for Alacritty
+# Dracula doesn't ship an official public light theme; this uses the
+# Alucard palette from Dracula Pro, with the same accent hues.
+
+[window]
+decorations_theme_variant = "Light"
+
+[colors.primary]
+background = "#fffbeb"
+foreground = "#1f1f1f"
+dim_foreground = "#6c664b"
+bright_foreground = "#1f1f1f"
+
+[colors.cursor]
+text = "#fffbeb"
+cursor = "#1f1f1f"
+
+[colors.vi_mode_cursor]
+text = "#fffbeb"
+cursor = "#644ac9"
+
+[colors.selection]
+text = "#1f1f1f"
+background = "#cfcfcf"
+
+[colors.search.matches]
+foreground = "#1f1f1f"
+background = "#a7e89b"
+
+[colors.search.focused_match]
+foreground = "#1f1f1f"
+background = "#ffd28f"
+
+[colors.footer_bar]
+foreground = "#fffbeb"
+background = "#1f1f1f"
+
+[colors.hints.start]
+foreground = "#fffbeb"
+background = "#846e15"
+
+[colors.hints.end]
+foreground = "#846e15"
+background = "#fffbeb"
+
+[colors.normal]
+black = "#1f1f1f"
+red = "#cb3a2a"
+green = "#14710a"
+yellow = "#846e15"
+blue = "#644ac9"
+magenta = "#a3144d"
+cyan = "#036a96"
+white = "#6c664b"
+
+[colors.bright]
+black = "#6c664b"
+red = "#d6402f"
+green = "#1c7d10"
+yellow = "#967d18"
+blue = "#745bd9"
+magenta = "#b81b57"
+cyan = "#0a7aa8"
+white = "#ffffff"
