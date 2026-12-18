@@ -1,0 +1,47 @@
+# ----------------------------------------------------
+# .gitignore – protect sensitive data from being pushed
+# ----------------------------------------------------
+
+# Environment & secret files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+secrets/
+
+# Private certificates & keys
+*.crt
+*.cer
+*.der
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Node modules (if you ever use npm)
+node_modules/
+
+# Editor swap files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.log
+
+# Local configuration that shouldn't be shared
+config.local.yaml
+config.local.json
+
+# Stow-generated symlinks (optional – keep them out if you don't want them tracked)
+stow/
